@@ -1,0 +1,5 @@
+{
+  "name": "LedgerLens AI",
+  "description": "An AI-Powered Audit Copilot for detecting suspicious transactions in General Ledger CSV files.",
+  "requestFramePermissions": []
+}
